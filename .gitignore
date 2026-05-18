@@ -1,0 +1,6 @@
+# Binários compilados (gerados por "go build")
+/parte1-const/parte1-const
+/parte2-typed-untyped/parte2-typed-untyped
+/parte3-iota/parte3-iota
+/parte4-pular-valores/parte4-pular-valores
+/parte5-bitmask/parte5-bitmask
